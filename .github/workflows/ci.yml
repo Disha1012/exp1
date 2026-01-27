@@ -22,5 +22,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run application
-        run: python app.py
+      - name: Run tests
+        run: pytest
+
+      - name: Run a simple command
+        run: echo "CI workflow is running"
